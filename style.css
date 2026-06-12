@@ -1,0 +1,1150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  overflow-y: auto;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #ff3333; 
+  border-bottom: 3px solid #000000;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.3rem;
+  color: #ffffff;
+}
+
+.logo .seal {
+  background-color: #ffffff;
+  color: #ff3333;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-right: 5px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #000000;
+}
+
+.btn-gym {
+  text-decoration: none;
+  background-color: #ffffff;
+  color: #ff3333;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+
+.btn-gym:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.hero-section {
+  height: calc(100vh - 65px);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                    url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1920');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  padding-left: 80px;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero-content .sub-title {
+  color: #ff3333;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.hero-content .main-title {
+  font-size: 3.2rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.hero-content .description {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 35px;
+  color: #dddddd;
+}
+
+/* Khu vực nút bấm phần dưới */
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.btn-main {
+  text-decoration: none;
+  background-color: #ff3333;
+  color: #ffffff;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-main:hover {
+  background-color: #ffffff;
+  color: #ff3333;
+}
+
+.btn-sub {
+  text-decoration: none;
+  background-color: transparent;
+  color: #ffffff;
+  padding: 14px 28px;
+  border: 2px solid #ffffff;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-sub:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Be Vietnam Pro', sans-serif; 
+}
+
+.services-section {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #f9f9f9;
+    font-family: Arial, sans-serif;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.services-title {
+    font-size: 2.3rem;
+    margin-bottom: 40px;
+    color: #111111;
+    font-weight: bold;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: nowrap;
+    max-width: 1100px;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.service-box {
+    background: white;
+    padding: 25px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 32%;
+    min-width: 250px;
+    box-sizing: border-box;
+    transition: transform 0.3s ease;
+}
+
+.service-box:hover {
+    transform: translateY(-5px);
+}
+
+.package-name {
+    color: #ff3333;
+    margin-bottom: 15px;
+    font-weight: bold;
+    font-size: 1.15rem;
+}
+
+.package-price {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #111111;
+}
+
+.package-time {
+    font-size: 0.9rem;
+    font-weight: normal;
+    color: #666;
+}
+
+.package-desc {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.btn-package {
+    background: #ff3333;
+    color: white;
+    padding: 8px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    display: inline-block;
+    font-size: 0.9rem;
+    transition: background 0.3s ease;
+}
+
+.btn-package:hover {
+    background: #cc0000; /* Di chuột vào nút sẽ tối màu đi tí */
+}
+
+.workout-section {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #f9f9f9;
+    font-family: Arial, sans-serif;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.workout-subtitle {
+    color: #ff3333;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.workout-title {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #111111;
+    margin-bottom: 15px;
+}
+
+.workout-meta {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 40px;
+}
+
+.workout-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px; 
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.workout-card {
+    background: white !important;
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05) !important;
+    text-align: left;
+    box-sizing: border-box;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 250px;
+    
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s ease !important;
+}
+
+.workout-card:hover {
+    transform: translateY(-6px) !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12) !important;
+}
+.workout-image-placeholder {
+    width: 40px; 
+    height: 40px; 
+    background-color: #ff3333; 
+    border-radius: 6px;
+    margin-bottom: 15px;
+    
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- FIX LỖI: ĐÃ THÊM DẤU CHẤM VÀ ĐÓNG NGOẶC CHUẨN CHỈ --- */
+.Workout-image-placeholder i {
+    color: #ffffff; 
+    font-size: 1.1rem; 
+} /* Đóng ngoặc ở đây để hết bị báo đỏ lan xuống dưới nè Ben! */
+
+.workout-card span, 
+.workout-duration,
+[class*="duration"], 
+[class*="time"] {
+    color: #ff3333 !important; 
+    font-weight: bold !important;
+    font-size: 0.85rem !important;
+    margin-top: 0 !important;
+}
+
+/* --- CHUYỂN CHỮ TIẾNG ANH SANG MÀU ĐỎ VÀ GIỮ THẲNG HÀNG --- */
+.workout-name .en-text {
+    color: #ff3333 !important; 
+    font-weight: bold !important;
+    margin-left: 8px !important; 
+    display: inline-block !important; 
+}
+
+/* --- PHẦN GIAO DIỆN HUẤN LUYỆN VIÊN --- */
+.trainer-section {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #ffffff;
+    font-family: 'Be Vietnam Pro', Arial, sans-serif;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.trainer-subtitle {
+    color: #ff3333;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.trainer-title {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #111111;
+    margin-bottom: 12px;
+}
+
+.trainer-meta {
+    color: #666666;
+    font-size: 0.95rem;
+    margin-bottom: 40px;
+}
+
+.trainer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+/* ==================================================================
+   BỘ CSS ĐẶC TRỊ GIAO DIỆN HLV: ÉP DÀN NGANG, ĐÓNG KHUNG, HIỆN ẢNH & HOVER
+   ================================================================== */
+
+/* ÉP TIÊU ĐỀ RA CHÍNH GIỮA TUYỆT ĐỐI */
+.trainers-section {
+    width: 100% !important;
+    padding: 60px 20px !important;
+    box-sizing: border-box !important;
+    background: #f9f9f9 !important; /* Nền xám nhạt để làm nổi bật khung card trắng */
+}
+.trainer-subtitle, .trainer-title, .trainer-desc {
+    text-align: center !important;
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+.trainer-subtitle { font-size: 14px !important; color: #666666 !important; margin-bottom: 5px !important; }
+.trainer-title { font-size: 32px !important; color: #ff3333 !important; font-weight: bold !important; margin: 10px auto !important; }
+.trainer-desc { font-size: 16px !important; color: #555555 !important; margin-bottom: 40px !important; }
+
+/* BẮT BUỘC DÀN HÀNG NGANG KHỐI CHA */
+.trainer-grid {
+    display: flex !important;
+    flex-direction: row !important; /* Ép xếp ngang bằng mọi giá trên laptop */
+    justify-content: center !important;
+    align-items: stretch !important; /* Chiều cao các khung bằng nhau tăm tắp */
+    gap: 25px !important;
+    max-width: 1150px !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+}
+
+/* ĐÓNG KHUNG TRẮNG TINH TẾ CHO TỪNG HLV */
+.trainer-card {
+    background: #ffffff !important; /* Màu nền khung trắng */
+    border-radius: 16px !important;
+    padding: 30px 20px !important;
+    text-align: center !important;
+    box-sizing: border-box !important;
+    flex: 1 !important;
+    max-width: 320px !important;
+    min-width: 250px !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05) !important; /* Đổ bóng nhẹ quanh khung */
+    border: 1px solid #eeeeee !important; /* Viền mờ nhẹ của khung */
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important; /* Chuyển động hover mượt */
+}
+
+/* HIỆU ỨNG HOVER DI CHUỘT: NHẤC KHUNG LÊN 8PX VÀ ĐỔ BÓNG ĐẬM */
+.trainer-card:hover {
+    transform: translateY(-8px) !important;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* KHUNG CHỨA ẢNH ĐẠI DIỆN TRÒN CHỐNG BỊ MÉO */
+.trainer-img-box {
+    width: 130px !important;
+    height: 130px !important;
+    margin: 0 auto 15px auto !important;
+    border-radius: 50% !important;
+    overflow: hidden !important;
+    border: 3px solid #ff3333 !important; /* Viền đỏ bo quanh ảnh tròn */
+}
+.trainer-img-box img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    display: block !important;
+}
+
+/* THÔNG TIN CHỮ BÊN TRONG CARD */
+.trainer-card h3 { font-size: 20px !important; margin: 10px 0 5px 0 !important; color: #222222 !important; }
+.trainer-spec { color: #ff3333 !important; font-weight: 600 !important; margin-bottom: 5px !important; display: block !important; }
+.trainer-exp { font-size: 14px !important; color: #777777 !important; margin-bottom: 20px !important; }
+
+/* DÀN NGANG CÁC ICON MẠNG XÃ HỘI (FB, INSTA, TIKTOK) */
+.trainer-socials {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center !important;
+    gap: 12px !important;
+    margin-top: auto !important; /* Đẩy bộ nút xuống sát đáy khung */
+    width: 100% !important;
+}
+.trainer-socials a {
+    display: inline-flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 36px !important;
+    height: 36px !important;
+    border-radius: 50% !important;
+    background: #f4f4f4 !important;
+    color: #333333 !important;
+    text-decoration: none !important;
+    transition: background 0.2s, color 0.2s !important;
+}
+/* Rê chuột vào từng icon mạng xã hội đổi sang màu đỏ */
+.trainer-socials a:hover { 
+    background: #ff3333 !important; 
+    color: #ffffff !important; 
+}
+
+/* TỰ ĐỘNG CO DỌC LẠI KHI MÀN HÌNH QUÁ BÉ (NHƯ ĐIỆN THOẠI) */
+@media (max-width: 580px) {
+    .trainer-grid { flex-direction: column !important; align-items: center !important; gap: 20px !important; }
+    .trainer-card { width: 90% !important; }
+}
+.footer-container {
+            max-width: 100% !important; /* Ép tràn hết 100% chiều ngang màn hình */
+            margin: 0 !important; /* Xóa bỏ căn giữa để đẩy hẳn về hai rìa */
+            display: flex !important;
+            flex-direction: row !important;
+            justify-content: space-between !important; /* Đẩy Logo kịch bên trái, Menu kịch bên phải */
+            align-items: center !important;
+            padding: 0 40px !important; /* Khoảng cách 40px này để giữ cho chữ không bị dính chặt vào viền màn hình, nếu Ben muốn sát nữa thì sửa số 40 thành số 10 nha */
+            width: 100% !important;
+            box-sizing: border-box !important;
+}
+/* ==================================================================
+           BỘ CSS ĐẶC TRỊ ÉP FOOTER TRÀN KỊCH SÀN RA SÁT VIỀN TRÁI / PHẢI
+           ================================================================== */
+        .main-footer {
+            background: #111317 !important;
+            padding: 25px 0 !important;
+            margin-top: 60px !important;
+            border-top: 2px solid #ff3333 !important;
+            
+            /* Tuyệt chiêu phá vỡ mọi khung bọc phía trên để tràn ra 2 rìa màn hình */
+            width: 100vw !important;
+            position: relative !important;
+            left: 50% !important;
+            right: 50% !important;
+            margin-left: -50vw !important;
+            margin-right: -50vw !important;
+            box-sizing: border-box !important;
+        }
+        
+        .footer-container {
+            max-width: 100% !important;
+            width: 100% !important;
+            display: flex !important;
+            flex-direction: row !important;
+            justify-content: space-between !important; /* Đẩy Logo sang kịch bên trái, khối menu sang kịch bên phải */
+            align-items: center !important;
+            
+            /* Khoảng cách đệm để chữ không bị dính chặt vào mép kính màn hình máy tính Dell */
+            padding: 0 40px !important; 
+            box-sizing: border-box !important;
+        }
+
+        /* LOGO SÁT RÌA BÊN TRÁI - TO RÕ BẮT MẮT */
+        .footer-logo {
+            color: #ffffff !important;
+            font-weight: 900 !important;
+            font-size: 24px !important;
+            letter-spacing: 1.5px !important;
+            text-transform: uppercase;
+        }
+        .footer-logo span {
+            color: #ff3333 !important;
+        }
+
+        /* KHỐI NHÓM BÊN PHẢI: ÉP MENU VÀ CHỮ SẢN PHẨM HỌC TẬP CHUNG HÀNG */
+        .footer-right-group {
+            display: flex !important;
+            flex-direction: row !important;
+            align-items: center !important;
+            gap: 35px !important;
+        }
+
+        /* MENU LIÊN KẾT */
+        .footer-links {
+            display: flex !important;
+            flex-direction: row !important;
+            gap: 25px !important;
+        }
+        .footer-links a {
+            color: #b0b5c5 !important;
+            text-decoration: none !important;
+            font-size: 15px !important;
+            font-weight: 500 !important;
+            transition: color 0.2s ease !important;
+        }
+        .footer-links a:hover {
+            color: #ff3333 !important;
+        }
+
+        /* CHỮ SẢN PHẨM HỌC TẬP MÀU XÁM */
+        .footer-copyright {
+            color: #777e90 !important; /* Màu xám chuẩn yêu cầu */
+            font-size: 14px !important;
+            font-weight: normal !important;
+            border-left: 1px solid #444955 !important; /* Vạch ngăn cách */
+            padding-left: 20px !important;
+            white-space: nowrap !important;
+        }
+
+        /* ĐIỆN THOẠI NHỎ TỰ ĐỘNG CHUYỂN THÀNH HÀNG DỌC CHỐNG LỖI */
+        @media (max-width: 900px) {
+            .main-footer {
+                width: 100% !important;
+                margin-left: 0 !important;
+                margin-right: 0 !important;
+                left: 0 !important;
+            }
+            .footer-container, .footer-right-group, .footer-links {
+                flex-direction: column !important;
+                gap: 15px !important;
+                text-align: center !important;
+            }
+            .footer-copyright {
+                border-left: none !important;
+                padding-left: 0 !important;
+            }
+        }
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --primary-color: #1a1a1a;
+    --accent-color: #ff5722;
+    --bg-color: #f4f6f9;
+    --card-bg: #ffffff;
+    --text-color: #333333;
+    --border-color: #dddddd;
+    --success-color: #2e7d32;
+    --danger-color: #c62828;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+header {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 30px 0;
+    text-align: center;
+    border-bottom: 5px solid var(--accent-color);
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #aaaaaa;
+    margin-top: 5px;
+}
+
+/* Layout chính sử dụng Grid */
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+@media(min-width: 768px) {
+    main {
+        grid-template-columns: 1fr 2fr;
+    }
+}
+
+/* Form Section & List Section */
+.form-section, .list-section {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+h2 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+    border-left: 4px solid var(--accent-color);
+    padding-left: 10px;
+}
+
+/* Form Elements */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.form-group input:focus, .form-group select:focus {
+    border-color: var(--accent-color);
+}
+
+/* Buttons */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+    width: 100%;
+    justify-content: center;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn-submit {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+.btn-submit:hover {
+    background-color: #e64a19;
+}
+
+.list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.list-header h2 {
+    margin-bottom: 0;
+}
+
+.btn-export {
+    background-color: var(--success-color);
+    color: white;
+    width: auto;
+}
+
+.btn-export:hover {
+    background-color: #1b5e20;
+}
+
+/* Table Styling */
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    min-width: 500px;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+th {
+    background-color: #f8f9fa;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #fcfcfc;
+}
+
+.btn-delete {
+    background-color: var(--danger-color);
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.btn-delete:hover {
+    background-color: #b71c1c;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 40px 0;
+    color: #777777;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+        /* ==================================================================
+   BỘ CSS CHUẨN - KHÔNG LỖI - ÉP FOOTER SÁT RÌA TRÁI PHẢI
+   ================================================================== */
+.main-footer {
+    background: #111317 !important;
+    padding: 25px 0 !important;
+    margin-top: 60px !important;
+    border-top: 2px solid #ff3333 !important;
+    
+    /* Phá vỡ mọi giới hạn của khung bọc bên trên để ép thanh đen tràn hết màn hình */
+    width: 100vw !important;
+    position: relative !important;
+    left: 50% !important;
+    margin-left: -50vw !important;
+    box-sizing: border-box !important;
+}
+
+.footer-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important; /* Đẩy logo sang kịch bên trái, khối menu sang kịch bên phải */
+    align-items: center !important;
+    
+    /* Khoảng đệm 30px nhỏ để chữ không bị dính chặt vào mép kính màn hình */
+    padding: 0 30px !important; 
+    box-sizing: border-box !important;
+}
+
+/* CHỮ HARMONY SANG TRÁI KỊCH SÀN */
+.footer-logo {
+    color: #ffffff !important;
+    font-weight: 900 !important;
+    font-size: 24px !important;
+    letter-spacing: 1.5px !important;
+    text-transform: uppercase;
+}
+.footer-logo span {
+    color: #ff3333 !important;
+}
+
+/* KHỐI NHÓM BÊN PHẢI: ÉP MENU VÀ CHỮ SẢN PHẨM HỌC TẬP CHUNG HÀNG */
+.footer-right-group {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 30px !important;
+}
+
+/* MENU LIÊN KẾT DẠT SANG PHẢI */
+.footer-links {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 25px !important;
+}
+.footer-links a {
+    color: #b0b5c5 !important;
+    text-decoration: none !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    transition: color 0.2s ease !important;
+}
+.footer-links a:hover {
+    color: #ff3333 !important;
+}
+
+/* CHỮ SẢN PHẨM HỌC TẬP THÀNH MÀU XÁM ĐỨNG CUỐI CÙNG BÊN PHẢI */
+.footer-copyright {
+    color: #777e90 !important;
+    font-size: 14px !important;
+    font-weight: normal !important;
+    border-left: 1px solid #444955 !important;
+    padding-left: 20px !important;
+    white-space: nowrap !important;
+}
+
+/* TỰ ĐỘNG CHUYỂN THÀNH HÀNG DỌC KHI XEM TRÊN ĐIỆN THOẠI */
+@media (max-width: 900px) {
+    .main-footer {
+        width: 100% !important;
+        margin-left: 0 !important;
+        left: 0 !important;
+    }
+    .footer-container, .footer-right-group, .footer-links {
+        flex-direction: column !important;
+        gap: 15px !important;
+        text-align: center !important;
+    }
+    .footer-copyright {
+        border-left: none !important;
+        padding-left: 0 !important;
+    }
+}
+/* ==================================================================
+   1. ĐỊNH DẠNG FOOTER TRÊN MÀN HÌNH MÁY TÍNH (LAPTOP)
+   ================================================================== */
+.main-footer {
+    background: #111317 !important;
+    padding: 25px 0 !important;
+    margin-top: 60px !important;
+    border-top: 2px solid #ff3333 !important;
+    
+    /* Ép tràn viền đen kịch hai bên màn hình */
+    width: 100vw !important;
+    position: relative !important;
+    left: 50% !important;
+    margin-left: -50vw !important;
+    box-sizing: border-box !important;
+}
+
+.footer-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important; /* Đẩy logo hết cỡ sang trái, menu hết cỡ sang phải */
+    align-items: center !important;
+    padding: 0 40px !important; /* Giữ khoảng cách 40px nhỏ chống dính lề màn hình */
+    box-sizing: border-box !important;
+}
+
+/* CHỮ HARMONY SANG TRÁI */
+.footer-logo {
+    color: #ffffff !important;
+    font-weight: 900 !important;
+    font-size: 24px !important;
+    letter-spacing: 1.5px !important;
+    text-transform: uppercase;
+}
+.footer-logo span {
+    color: #ff3333 !important;
+}
+
+/* KHỐI NHÓM BÊN PHẢI: ÉP BAY SANG PHẢI KỊCH KHUNG */
+.footer-right-group {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 30px !important;
+    margin-left: auto !important; /* Lệnh cốt lõi ép cả khối dạt sang phải */
+    justify-content: flex-end !important;
+}
+
+/* CÁC LIÊN KẾT MENU */
+.footer-links {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 25px !important;
+}
+.footer-links a {
+    color: #b0b5c5 !important;
+    text-decoration: none !important;
+    font-size: 15px !important;
+    font-weight: 500 !important;
+    transition: color 0.2s ease !important;
+}
+.footer-links a:hover {
+    color: #ff3333 !important;
+}
+
+/* CHỮ SẢN PHẨM HỌC TẬP CỦA BEN */
+.footer-copyright {
+    color: #777e90 !important;
+    font-size: 14px !important;
+    font-weight: normal !important;
+    border-left: 1px solid #444955 !important;
+    padding-left: 20px !important;
+    white-space: nowrap !important;
+}
+
+/* ==================================================================
+   2. TỰ ĐỘNG RESPONISVE (GIAO DIỆN TRÊN ĐIỆN THOẠI)
+   ================================================================== */
+@media (max-width: 900px) {
+    .main-footer {
+        width: 100% !important;
+        margin-left: 0 !important;
+        left: 0 !important;
+    }
+    
+    /* Trên điện thoại thì không dùng space-between nữa mà xếp hàng dọc ở giữa */
+    .footer-container {
+        flex-direction: column !important;
+        gap: 15px !important;
+        justify-content: center !important;
+        text-align: center !important;
+    }
+    
+    .footer-right-group {
+        flex-direction: column !important;
+        gap: 15px !important;
+        margin-left: 0 !important;
+        justify-content: center !important;
+    }
+    
+    .footer-links {
+        flex-direction: column !important;
+        gap: 12px !important;
+    }
+    
+    .footer-copyright {
+        border-left: none !important;
+        padding-left: 0 !important;
+    }
+}
+/* ==================================================================
+   TRỌN BỘ CSS RESPONSIVE FIX ALL (LANDING PAGE + QUẢN LÝ HỘI VIÊN)
+   ================================================================== */
+
+/* ------------------------------------------------------------------
+   MỐC 1: KHI MÀN HÌNH THU NHỎ DƯỚI 920PX (TABLET / MÀN HÌNH NHỎ)
+   ------------------------------------------------------------------ */
+@media (max-width: 920px) {
+    /* --- 1. Phần Giao Diện Chung / Header --- */
+    .navbar {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .nav-right {
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* --- 2. Phần Hero Section (Đánh thức sức mạnh...) --- */
+    .hero-section {
+        padding: 80px 20px;
+        text-align: center;
+    }
+
+    .main-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    /* --- 3. Phần Các Gói Tập (Dòng 172 cũ của Ben) --- */
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    /* --- 4. Phần Khối Quản Lý Hội Viên (Dynamic/Harmony) --- */
+    .container {
+        flex-direction: column;
+        padding: 20px;
+        gap: 30px;
+    }
+
+    .form-section {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .list-section {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Tiêu đề danh sách và nút Excel xếp dọc */
+    .list-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .btn-btn-export {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* --- 5. Phần Footer cuối trang --- */
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .footer-right-group, .footer-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+}
+
+/* ------------------------------------------------------------------
+   MỐC 2: KHI MÀN HÌNH DƯỚI 560PX (ĐIỆN THOẠI DI ĐỘNG KHỔ NHỎ)
+   ------------------------------------------------------------------ */
+@media (max-width: 560px) {
+    /* --- 1. Phần Hero Section --- */
+    .main-title {
+        font-size: 2rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* --- 2. Phần Các Gói Tập --- */
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    /* --- 3. Phần Form Nhập Liệu --- */
+    .form-group input, 
+    .form-group select, 
+    .btn-submit {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* --- 4. Phần Bảng Dữ Liệu (Quan trọng nhất để không bị vỡ) --- */
+    /* Tạo khung cuộn ngang thông minh cho table-container của Ben */
+    .table-container {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch; /* Vuốt mượt trên iPhone/Android */
+        border: 1px solid #ddd;
+    }
+
+    /* Ép bảng giữ một khoảng rộng tối thiểu cố định để chữ không dính vào nhau */
+    #memberTable {
+        min-width: 650px;
+    }
+}

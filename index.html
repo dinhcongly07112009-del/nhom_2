@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Phòng tập Gym & Yoga</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap">
+    
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+
+</head>
+</head>
+    <header class="navbar">
+        <div class="logo">
+            <span class="seal">G</span> HARMONY GYM & YOGA
+        </div>
+        
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="#">Quy Trình Tập Luyện</a></li>
+                <li><a href="#">Lịch Tập Luyện</a></li>
+                <li><a href="#">Huấn Luyện Viên</a></li>
+                <li><a href="#">Liên Hệ</a></li>
+            </ul>
+            <a href="#" class="btn-gym">Đăng Ký</a>
+        </div>
+    </header>
+
+    <main class="hero-section">
+        <div class="hero-content">
+            <p class="sub-title">YOGA - GYM - FITNESS</p>
+            <h1 class="main-title">ĐÁNH THỨC SỨC MẠNH<br>TÌM LẠI VÓC DÁNG</h1>
+            <p class="description">
+                Hệ thống phòng tập hiện đại cùng đội ngũ Huấn luyện viên chuyên nghiệp 
+                sẽ giúp bạn thay đổi bản thân, đạt được mục tiêu hình thể mong muốn.
+            </p>
+            <div class="hero-buttons">
+                <a href="#" class="btn-main">Xem Thử Thách 7 Ngày</a>
+                <a href="#" class="btn-sub">Đặt Lịch Tư Vấn</a>
+            </div>
+        </div>
+    </main>
+<section class="services-section">
+        <h2 class="services-title">CÁC GÓI TẬP TẠI HARMONY</h2>
+        
+        <div class="services-container">
+            
+            <div class="service-box">
+                <h3 class="package-name">GÓI NHẬP MÔN (BEGINNER)</h3>
+                <p class="package-price">150.000đ <span class="package-time">/ 2 Tuần</span></p>
+                <p class="package-desc">Trải nghiệm 14 ngày tập luyện, được hướng dẫn sử dụng máy móc và đo chỉ số inbody miễn phí.</p>
+                <a href="#" class="btn-package">Chọn Gói</a>
+            </div>
+
+            <div class="service-box">
+                <h3 class="package-name">GÓI CƠ BẢN (GYM)</h3>
+                <p class="package-price">300.000đ <span class="package-time">/ Tháng</span></p>
+                <p class="package-desc">Tập luyện tự do không giới hạn thời gian trong ngày với đầy đủ máy móc hiện đại.</p>
+                <a href="#" class="btn-package">Chọn Gói</a>
+            </div>
+
+            <div class="service-box">
+                <h3 class="package-name">GÓI VIP (GYM & YOGA)</h3>
+                <p class="package-price">600.000đ <span class="package-time">/ Tháng</span></p>
+                <p class="package-desc">Bao gồm các lớp Yoga chuyên sâu, có tủ đồ riêng, nước uống và phòng tắm nóng lạnh.</p>
+                <a href="#" class="btn-package">Chọn Gói</a>
+            </div>
+
+        </div>
+    </section>
+<section class="workout-section">
+        <span class="workout-subtitle">LỘ TRÌNH HOÀN HẢO</span>
+        <h2 class="workout-title">Các Bài Tập Theo Nhóm Cơ Được Yêu Thích Nhất</h2>
+        <p class="workout-meta">Tập luyện khoa học, tác động sâu từ cơ tay đến cơ chân đùi.</p>
+        
+        <div class="workout-grid">
+            
+            <div class="workout-card">
+                <div class="workout-image-placeholder">
+                    <i class="fa-solid fa-person-running"></i>
+                </div>
+                <h3 class="workout-name">Cơ Đùi Trước <span style="color: #ff3333 !important; font-weight: bold; margin-left: 8px;">Squat</span></h3>
+                <p class="workout-desc">Phát triển cơ đùi săn chắc, tăng sức mạnh nền tảng cho đôi chân.</p>
+                <span class="workout-duration">Thời gian: 15 phút</span>
+            </div>
+
+            <div class="workout-card">
+                <div class="workout-image-placeholder">
+                    <i class="fa-solid fa-shoe-prints"></i>
+                </div>
+                <h3 class="workout-name">Cơ Bắp Chuối <span style="color: #ff3333 !important; font-weight: bold; margin-left: 8px;">Calf Raise</span></h3>
+                <p class="workout-desc">Tập trung làm thon gọn và cắt nét cho phần bắp chân dưới.</p>
+                <span class="workout-duration">Thời gian: 10 phút</span>
+            </div>
+
+            <div class="workout-card">
+                <div class="workout-image-placeholder">
+                    <i class="fa-solid fa-dumbbell"></i>
+                </div>
+                <h3 class="workout-name">Cơ Tay Trước <span style="color: #ff3333 !important; font-weight: bold; margin-left: 8px;">Bicep Curl</span></h3>
+                <p class="workout-desc">Giúp bắp tay cuồn cuộn khỏe khoắn với các bài tạ đơn cơ bản.</p>
+                <span class="workout-duration">Thời gian: 12 phút</span>
+            </div>
+
+            <div class="workout-card">
+                <div class="workout-image-placeholder">
+                    <i class="fa-solid fa-weight-hanging"></i>
+                </div>
+                <h3 class="workout-name">Cơ Tay Sau <span style="color: #ff3333 !important; font-weight: bold; margin-left: 8px;">Tricep Pushdown</span></h3>
+                <p class="workout-desc">Đánh tan mỡ thừa vùng bắp tay sau, giúp tay săn chắc toàn diện.</p>
+                <span class="workout-duration">Thời gian: 12 phút</span>
+            </div>
+
+            <div class="workout-card">
+                <div class="workout-image-placeholder">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3 class="workout-name">Cơ Ngực <span style="color: #ff3333 !important; font-weight: bold; margin-left: 8px;">Bench Press</span></h3>
+                <p class="workout-desc">Xây dựng khuôn ngực dày, nở nang và tăng sức mạnh thân trên.</p>
+                <span class="workout-duration">Thời gian: 20 phút</span>
+            </div>
+
+            <div class="workout-card">
+                <div class="workout-image-placeholder">
+                    <i class="fa-solid fa-user-ninja"></i>
+                </div>
+                <h3 class="workout-name">Cơ Lưng Xô <span style="color: #ff3333 !important; font-weight: bold; margin-left: 8px;">Lat Pulldown</span></h3>
+                <p class="workout-desc">Tạo form lưng chữ V chữ X chuẩn chỉnh, cải thiện tư thế đứng.</p>
+                <span class="workout-duration">Thời gian: 18 phút</span>
+            </div>
+
+            <div class="workout-card">
+                <div class="workout-image-placeholder">
+                    <i class="fa-solid fa-child-reaching"></i>
+                </div>
+                <h3 class="workout-name">Cơ Vai <span style="color: #ff3333 !important; font-weight: bold; margin-left: 8px;">Shoulder Press</span></h3>
+                <p class="workout-desc">Phát triển bờ vai rộng, vuông vắn và hỗ trợ các bài tập khác.</p>
+                <span class="workout-duration">Thời gian: 15 phút</span>
+            </div>
+
+            <div class="workout-card">
+                <div class="workout-image-placeholder">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+                <h3 class="workout-name">Cơ Bụng <span style="color: #ff3333 !important; font-weight: bold; margin-left: 8px;">Crunch / Plank</span></h3>
+                <p class="workout-desc">Đốt cháy mỡ bụng, kiến tạo múi cơ và tăng sức bền cốt lõi.</p>
+                <span class="workout-duration">Thời gian: 10 phút</span>
+            </div>
+
+        </div>
+    </section>
+<style>
+        /* Ép hiệu ứng nảy mượt mà trực tiếp trong HTML */
+        .premium-trainer-card {
+            flex: 1;
+            background: #f9f9f9 !important;
+            border-radius: 16px !important;
+            padding: 30px 20px !important;
+            text-align: center !important;
+            box-sizing: border-box !important;
+            border: 1px solid #eeeeee !important;
+            max-width: 340px !important;
+            transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.02) !important;
+        }
+
+        /* Khi di chuột vào ô: Ép buộc phải nhấc người nảy lên 12px */
+        .premium-trainer-card:hover {
+            transform: translateY(-12px) !important;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1) !important;
+            background-color: #ffffff !important;
+        }
+
+        /* Hiệu ứng mượt cho nút MXH */
+        .trainer-socials a {
+            transition: all 0.2s ease !important;
+        }
+        .trainer-socials a:hover {
+            background: #ff3333 !important;
+            color: #ffffff !important;
+            transform: scale(1.15) !important;
+        }
+    </style>
+<section class="trainers-section">
+        <p class="trainer-subtitle">ĐỘI NGŨ CHUYÊN GIA</p>
+        <h2 class="trainer-title">Gặp Gỡ Các Huấn Luyện Viên</h2>
+        <p class="trainer-desc">Những người đồng hành chuyên nghiệp giúp bạn bứt phá giới hạn bản thân.</p>
+
+        <div class="trainer-grid">
+            <div class="trainer-card">
+                <div class="trainer-img-box">
+                    <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=500&auto=format&fit=crop&q=60" alt="Nguyễn Hoàng Nam">
+                </div>
+                <h3>Nguyễn Hoàng Nam</h3>
+                <span class="trainer-spec">Gym Expert</span>
+                <p class="trainer-exp">Kinh nghiệm: 5 năm</p>
+                <div class="trainer-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+
+            <div class="trainer-card">
+                <div class="trainer-img-box">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=500&auto=format&fit=crop&q=60" alt="Trần Thu Thảo">
+                </div>
+                <h3>Trần Thu Thảo</h3>
+                <span class="trainer-spec">Yoga & Pilates</span>
+                <p class="trainer-exp">Kinh nghiệm: 4 năm</p>
+                <div class="trainer-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+
+            <div class="trainer-card">
+                <div class="trainer-img-box">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500&auto=format&fit=crop&q=60" alt="Phạm Minh Đức">
+                </div>
+                <h3>Phạm Minh Đức</h3>
+                <span class="trainer-spec">Kickboxing & Cardio</span>
+                <p class="trainer-exp">Kinh nghiệm: 6 năm</p>
+                <div class="trainer-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="container">
+            <h1>HARMONY GYM & YOGA</h1>
+            <p>Hệ thống quản lý hội viên & Gói tập</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <h2>Đăng Ký Hội Viên Mới</h2>
+            <form id="memberForm">
+                <div class="form-group">
+                    <label for="fullName">Họ và Tên:</label>
+                    <input type="text" id="fullName" required placeholder="Nhập họ tên hội viên">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Số Điện Thoại:</label>
+                    <input type="tel" id="phone" required placeholder="Nhập số điện thoại">
+                </div>
+                <div class="form-group">
+                    <label for="package">Gói Tập:</label>
+                    <select id="package">
+                        <option value="Gói Nhập Môn - 150.000đ">Gói Nhập Môn- 150.000đ/Tháng</option>
+                        <option value="Gói Cơ Bản - 300.000đ">Gói Cơ Bản - 300.000đ/Tháng</option>
+                        <option value="Gói VIP - 600.000đ">Gói VIP - 600.000đ</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="joinDate">Ngày Đăng Ký:</label>
+                    <input type="date" id="joinDate" required>
+                </div>
+                <button type="submit" class="btn btn-submit">Thêm Hội Viên</button>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <div class="list-header">
+                <h2>Danh Sách Hội Viên Hiện Tại</h2>
+                <button id="exportBtn" class="btn btn-export">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                    Xuất File Excel
+                </button>
+            </div>
+            
+            <div class="table-container">
+                <table id="memberTable">
+                    <thead>
+                        <tr>
+                            <th>STT</th>
+                            <th>Họ và Tên</th>
+                            <th>Số Điện Thoại</th>
+                            <th>Gói Tập</th>
+                            <th>Ngày Đăng Ký</th>
+                            <th>Hành Động</th>
+                        </tr>
+                    </thead>
+                    <tbody id="memberList">
+                        <tr>
+                            <td>1</td>
+                            <td>Nguyễn Văn A</td>
+                            <td>0901234567</td>
+                            <td>Gói 3 Tháng - 1.100.000đ</td>
+                            <td>2026-06-01</td>
+                            <td><button class="btn-delete" onclick="deleteRow(this)">Xóa</button></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Trần Thị B</td>
+                            <td>0912345678</td>
+                            <td>Gói 12 Tháng (VIP) - 3.600.000đ</td>
+                            <td>2026-06-10</td>
+                            <td><button class="btn-delete" onclick="deleteRow(this)">Xóa</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Dynamic Fitness Center. Hệ thống quản lý nội bộ.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+   <footer class="main-footer">
+        <div class="footer-container">
+            
+            <div class="footer-logo">HARMONY <span>GYM & YOGA</span></div>
+            
+            <div class="footer-right-group">
+                
+                <div class="footer-links">
+                    <a href="#">Quy Trình</a>
+                    <a href="#">Lịch Tập</a>
+                    <a href="#">Huấn Luyện Viên</a>
+                    <a href="#">Liên Hệ</a>
+                </div> <div class="footer-copyright">
+                    2026 Sản phẩm học tập của Ben
+                </div> 
+            </div> 
+        </div>
+            
+            </footer>
+    <style>
+        /* Khóa chống tràn trang */
+        .trainers-section, .main-footer {
+            box-sizing: border-box !important;
+            font-family: sans-serif;
+        }
+
+        /* 1. VÙNG HUẤN LUYỆN VIÊN */
+        .trainers-section {
+            width: 100% !important;
+            padding: 70px 20px !important;
+            background: #fdfdfd !important; /* Nền sáng để lộ khung card */
+        }
+        .trainer-subtitle, .trainer-title, .trainer-desc {
+            text-align: center !important;
+            display: block !important;
+            margin-left: auto !important;
+            margin-right: auto !important;
+        }
+        .trainer-subtitle { font-size: 14px !important; color: #777777 !important; margin-bottom: 5px !important; font-weight: bold; }
+        .trainer-title { font-size: 32px !important; color: #ff3333 !important; font-weight: bold !important; margin: 10px auto !important; }
+        .trainer-desc { font-size: 16px !important; color: #666666 !important; margin-bottom: 45px !important; }
+
+        /* ÉP DÀN HÀNG NGANG CHO CẢ 3 HLV CHỐNG ĐỔ DỌC */
+        .trainer-grid {
+            display: flex !important;
+            flex-direction: row !important;
+            justify-content: center !important;
+            align-items: stretch !important;
+            gap: 30px !important;
+            max-width: 1140px !important;
+            margin: 0 auto !important;
+            width: 100% !important;
+        }
+
+        /* KHUNG ĐÓNG TRẮNG CHO TỪNG HLV */
+        .trainer-card {
+            background: #ffffff !important;
+            border-radius: 16px !important;
+            padding: 35px 25px !important;
+            text-align: center !important;
+            flex: 1 !important;
+            max-width: 320px !important;
+            min-width: 260px !important;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08) !important; /* Đổ bóng tạo khung nổi */
+            border: 1px solid #eaeaea !important;
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: center !important;
+            transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s ease !important;
+        }
+
+        /* HIỆU ỨNG HOVER DI CHUỘT NHẤC KHUNG LÊN */
+        .trainer-card:hover {
+            transform: translateY(-10px) !important;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15) !important;
+        }
+
+        /* KHUNG ẢNH ĐẠI DIỆN TRÒN */
+        .trainer-img-box {
+            width: 130px !important;
+            height: 130px !important;
+            margin: 0 auto 20px auto !important;
+            border-radius: 50% !important;
+            overflow: hidden !important;
+            border: 3px solid #ff3333 !important;
+        }
+        .trainer-img-box img {
+            width: 100% !important;
+            height: 100% !important;
+            object-fit: cover !important;
+            display: block !important;
+        }
+
+        .trainer-card h3 { font-size: 21px !important; margin: 10px 0 5px 0 !important; color: #111111 !important; }
+        .trainer-spec { color: #ff3333 !important; font-weight: 600 !important; margin-bottom: 6px !important; display: block !important; }
+        .trainer-exp { font-size: 14px !important; color: #777777 !important; margin-bottom: 20px !important; }
+
+        /* ICON MXH DÀN HÀNG NGANG */
+        .trainer-socials {
+            display: flex !important;
+            flex-direction: row !important;
+            justify-content: center !important;
+            gap: 12px !important;
+            margin-top: auto !important;
+            width: 100% !important;
+        }
+        .trainer-socials a {
+            display: inline-flex !important;
+            justify-content: center !important;
+            align-items: center !important;
+            width: 36px !important;
+            height: 36px !important;
+            border-radius: 50% !important;
+            background: #f5f5f5 !important;
+            color: #333333 !important;
+            text-decoration: none !important;
+            transition: background 0.2s, color 0.2s !important;
+        }
+        .trainer-socials a:hover { background: #ff3333 !important; color: #ffffff !important; }
+
+        /* 2. THANH FOOTER ĐEN XÌ CUỐI TRANG */
+        .main-footer {
+            background: #1a1c24 !important; /* Màu đen chuẩn */
+            padding: 25px 0 !important;
+            width: 100% !important;
+            margin-top: 50px !important;
+        }
+        .footer-container {
+            max-width: 1140px !important;
+            margin: 0 auto !important;
+            display: flex !important;
+            flex-direction: row !important; /* Ép dàn ngang logo và menu */
+            justify-content: space-between !important;
+            align-items: center !important;
+            padding: 0 20px !important;
+            width: 100% !important;
+            box-sizing: border-box !important;
+        }
+        .footer-logo {
+            color: #ffffff !important;
+            font-weight: bold !important;
+            font-size: 16px !important;
+            letter-spacing: 1px;
+        }
+        .footer-links {
+            display: flex !important;
+            flex-direction: row !important; /* Menu dàn ngang mượt */
+            gap: 25px !important;
+        }
+        .footer-links a {
+            color: #a0a5b5 !important;
+            text-decoration: none !important;
+            font-size: 14px !important;
+            transition: color 0.2s !important;
+        }
+        .footer-links a:hover {
+            color: #ffffff !important;
+        }
+
+        /* RESPONSIVE KHI XEM TRÊN ĐIỆN THOẠI NHỎ */
+        @media (max-width: 600px) {
+            .trainer-grid { flex-direction: column !important; align-items: center !important; gap: 20px !important; }
+            .trainer-card { width: 95% !important; }
+            .footer-container { flex-direction: column !important; gap: 15px !important; text-align: center !important; }
+            .footer-links { flex-direction: column !important; gap: 10px !important; }
+        }
+    </style>
+</body>
+</html>
